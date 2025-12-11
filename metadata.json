@@ -1,0 +1,8 @@
+{
+  "name": "SceneGuide",
+  "description": "AI-powered situational awareness assistant for visually impaired and elderly users, featuring high-contrast modes and voice guidance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
